@@ -1,6 +1,6 @@
 cask "fuselane" do
-  version "1.1.1"
-  sha256 "3b20773e61934f7b052dc8c46bc41797c714e7ba9a9059d3e58ce2f049156593"
+  version "1.2.0"
+  sha256 "9ea50140dc6c72978eb30c6743cfe9c6efb4334cf53af154ec784676ae37837a"
 
   url "https://github.com/ArshPunisher/fuselane/releases/download/v#{version}/Fuselane_#{version}_macos-universal.dmg"
   name "Fuselane"
