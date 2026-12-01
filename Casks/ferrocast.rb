@@ -22,9 +22,9 @@ cask "ferrocast" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Ferrocast.app"]
   end
 
+  # The Ferrocast data folder (settings, designs, clips) is left in place on purpose.
   zap trash: [
     "~/Library/Application Support/com.clearcraftlabs.ferrocast",
-    "~/Library/Application Support/Ferrocast",
     "~/Library/Caches/com.clearcraftlabs.ferrocast",
     "~/Library/LaunchAgents/Ferrocast.plist",
     "~/Library/Preferences/com.clearcraftlabs.ferrocast.plist",
