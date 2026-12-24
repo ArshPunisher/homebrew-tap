@@ -1,6 +1,6 @@
 cask "ferrocast" do
-  version "4.3.0"
-  sha256 "e728af24a70034ee6b4ebcada4b609b9797c7d0c509c35efa46599997bdce725"
+  version "4.3.1"
+  sha256 "49bf439f4be5a8a7510d7f0abb267170461f583098d37a6e740bea32157a50f3"
 
   url "https://github.com/ArshPunisher/ferrocast/releases/download/v#{version}/Ferrocast_#{version}_universal.dmg"
   name "Ferrocast"
